@@ -1,0 +1,12 @@
+[project]
+name = "eece-576n"
+version = "0.1.0"
+description = "Course environment for EECE 576N: From MDPs to Deep RL (Fall 2026)"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.6.3",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pikepdf>=10.16.0",
+    "reportlab>=5.0.1",
+]
